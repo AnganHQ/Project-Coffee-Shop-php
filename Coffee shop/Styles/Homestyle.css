@@ -1,0 +1,280 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navbar{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background: rgba(129, 58, 0, 0.74);
+    height: 70px;
+}
+
+.navleft{
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.navleft img{
+
+    display: flex;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+.navleft h1{
+
+    padding-top: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(48, 12, 12);
+}
+
+.navright{
+
+    display: flex;
+    justify-content: center;
+}
+
+.navright ul{
+
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding-top: 20px;
+    padding-left: 30px;
+    margin-left: 50px;
+}
+
+.navright ul li{
+
+    font-size: 25px;
+}
+
+.navright ul li a{
+
+    text-decoration: none;
+    color: rgb(129, 47, 0);
+}
+
+.navright ul li a:hover{
+
+    color: rgb(73, 29, 0);
+}
+
+.takeabreak{
+
+    display: flex;
+    flex-grow: 0;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    color: rgb(48, 12, 12);
+}
+
+.main-caro{
+
+    height: 440px;
+    width: 800px;
+    position: relative;
+    left: 250px;
+    margin-bottom: 50px;
+}
+
+.main-caro ul{
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.caro-img{
+
+    position: absolute;
+    inset: 0;
+}
+
+.caro-img > img{
+
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.images-car{
+
+    display: none;
+}
+
+.images-car.active{
+
+    display: block;
+}
+
+.button{
+
+    position: absolute;
+    z-index: 5;
+    background: rgba(246, 201, 129, 0.22);
+    border: none;
+    font-size: 4em;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    padding: 0 .1em;
+}
+
+.button:hover,
+.button:focus{
+
+    background: rgba(154, 124, 77, 0.8);
+    color: rgb(255, 202, 105);
+}
+
+.button:focus{
+
+    border: 1px solid black;
+}
+
+.button.prev{
+
+    left: 0;
+}
+
+.button.next{
+
+    right: 0;
+}
+
+.three-main{
+
+    margin-bottom: 80px;
+    margin-top: 80px;
+    margin-left: 70px;
+    margin-right: 70px;
+    padding: 15px 50px;
+    display: flex;
+    column-wrap: auto;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 150px;
+}
+
+.one-main{
+
+    color: rgb(48, 12, 12);
+    font-size: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 50px;
+}
+
+.two-main{
+
+    height: auto;
+    width: 26px;
+    border-radius: 12px;
+    background: rgba(69, 233, 239, 0.4);
+    margin-left: 50px;
+}
+
+.last-one{
+
+    font-size: 4vh;
+    color: rgb(129, 47, 0);
+}
+
+.card-display{
+
+    width: 80%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: 80px;
+    margin-bottom: 400px;
+}
+
+.boxcard{
+
+    height: auto;
+    width: 340px;
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+
+    height: 100%;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 17px;
+    box-shadow: 10px 10px 20px 0px rgba(0, 0, 0, 0.3);
+    background: rgb(231, 255, 253);
+    transition: transform 0.3s ease-in;
+    cursor: pointer;
+}
+
+.card:hover{
+
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px 0px rgba(129, 58, 0, 0.3);
+}
+
+.card img{
+
+    margin-top: 50px;
+    height: 220px;
+    width: 220px;
+}
+
+.card p{
+
+    margin-top: 15px;
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+
+.coffee-button{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 200px;
+}
+
+.coffee-button button{
+
+    font-size: 20px;
+    padding: 25px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    background: rgba(129, 58, 0, 0.74);
+    box-shadow: 10px 10px 20px 0px rgba(129, 58, 0, 0.3);
+    cursor: pointer;
+}
+
+footer{
+
+    height: 200px;
+    background: rgba(129, 58, 0, 0.808);
+}
