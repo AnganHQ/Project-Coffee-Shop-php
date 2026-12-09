@@ -1,0 +1,33 @@
+.current-image {
+    margin: -4px 0 16px;
+}
+
+.current-image img {
+    width: 100%;
+    height: 145px;
+    display: block;
+    object-fit: cover;
+    border-radius: 5px;
+    background: #eee5da;
+}
+
+.current-image span {
+    margin-top: 6px;
+    display: block;
+    color: #968d84;
+    font-size: 10px;
+}
+
+.image-panel .upload-area {
+    min-height: 135px;
+}
+
+@media (max-width: 900px) {
+    .current-image img {
+        height: 190px;
+    }
+
+    .image-panel .upload-area {
+        min-height: 150px;
+    }
+}

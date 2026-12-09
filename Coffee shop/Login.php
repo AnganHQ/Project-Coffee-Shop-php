@@ -29,26 +29,40 @@ if(isset($_SESSION["user"])){
             <form action="login.php" class="login-form" id="loginForm" novalidate method="POST">
                 <?php
                 if(isset($_POST["login"])){
-                    $email = $_POST["email"];
-                    $password = $_POST["password"];
+                    $email = trim($_POST["email"] ?? "");
+                    $password = $_POST["password"] ?? "";
                     require_once "DatabaseConnect.php";
-                    $sql = "SELECT * FROM userlist WHERE user_email = '$email'";
-                    $query = mysqli_query($conn, $sql);
-                    $user = mysqli_fetch_array($query, MYSQLI_ASSOC);
+                    $sql = "SELECT user_id, user_name, user_email, user_password, user_role
+                            FROM userlist
+                            WHERE user_email = ?";
+                    $stmt = mysqli_stmt_init($conn);
+
+                    if(!mysqli_stmt_prepare($stmt, $sql)){
+                        die("Could not prepare the login query: " . mysqli_error($conn));
+                    }
+
+                    mysqli_stmt_bind_param($stmt, "s", $email);
+                    if(!mysqli_stmt_execute($stmt)){
+                        die("Could not check the login details: " . mysqli_stmt_error($stmt));
+                    }
+
+                    $query = mysqli_stmt_get_result($stmt);
+                    $user = $query ? mysqli_fetch_assoc($query) : null;
+                    mysqli_stmt_close($stmt);
 
                     if($user){
                         $verify = password_verify($password ,$user["user_password"]);
-                        session_start();
                         if($verify){
+                            session_regenerate_id(true);
                             $_SESSION["user"] = "yes";
+                            $_SESSION["user_id"] = (int) $user["user_id"];
                             $_SESSION["role"] = $user["user_role"];
                             $_SESSION["fullname"] = $user["user_name"];
 
                             if($_SESSION["role"] == "admin"){
                                 header("Location: Adminindex.php");
                                 die();
-                            }
-                            else{
+                            } else{
                                 header("Location: Buyerindex.php");
                                 die();
                             }

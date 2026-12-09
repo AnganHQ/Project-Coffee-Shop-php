@@ -3,84 +3,105 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Light Shot Coffee</title>
-    <link rel="stylesheet" href="Styles/Homestyle.css" />
+    <meta name="theme-color" content="#f7f3ed" />
+    <meta name="description" content="Find your moment at Light Shot Cafe. Thoughtfully made coffee, familiar favorites, and a little room to slow down." />
+    <title>Light Shot Cafe | Find your moment</title>
+    <link rel="stylesheet" href="Styles/Homestyle.css?v=2" />
   </head>
   <body>
-    <div class="navbar">
-      <div class="navleft">
-        <a href="Home.html"><img src="images/ima1.jpg" alt="" /></a>
-        <h1>Light Shot Cafe</h1>
-      </div>
-      <div class="navright">
-        <ul>
-          <li><a href="">Home</a></li>
-          <li><a href="">Items</a></li>
-          <li><a href="About.html">About</a></li>
-          <li><a href="">Contact us</a></li>
-          <li><a href="Signup.php">Log in</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="takeabreak">
-      <h1><i>Take a break</i></h1>
-    </div>
-    <div class="main-caro">
-        <button class="button prev" onclick="slideimg(-1)">&#8249;</button>
-        <button class="button next" onclick="slideimg(1)">&#8250;</button>
-      <div class="carousel">
-        <ul>
-          <li class="caro-img"><img class="images-car active" src="images/ima2.jpg" alt="img1" /></li>
-          <li class="caro-img"><img class="images-car" src="images/ima3.jpg" alt="img2" /></li>
-          <li class="caro-img"><img class="images-car" src="images/ima4.jfif" alt="img3" /></li>
-          <li class="caro-img"><img class="images-car" src="images/logolol.jpg" alt="img4" /></li>
-        </ul>
-      </div>
-    </div>
-    <div class="three-main">
-      <div class="one-main">
-        <h2>Choose</h2>
-        <h2>Your</h2>
-        <h2>Delicacy</h2>
-      </div>
-      <div class="two-main">
+    <header class="site-header">
+      <a class="brand" href="Home.html" aria-label="Light Shot Cafe home">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-name">Light Shot <small>CAFE</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="Home.html" aria-current="page">Home</a>
+        <a class="nav-link" href="#menu">Our menu</a>
+        <a class="nav-link" href="About.html">Our story</a>
+        <a class="nav-button" href="Login.php">Sign in <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-      </div>
-      <div class="last-one">
-        <p>Curated flavors, crafted with precision. We believe every bean tells a story and every pastry is a masterpiece. Explore our selection of seasonal blends and house-made delicacies, refined for the true connoisseur.</p>
-      </div>
-    </div>
-    <div class="card-display">
-      <div class="boxcard">
-        <div class="card">
-          <img src="images/ima01.jfif" alt="">
-          <p>Cappuccino</p>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> YOUR NEIGHBORHOOD COFFEE HOUSE</p>
+          <h1 id="hero-title">A little pause.<br />A <em>better</em> day.</h1>
+          <p class="hero-description">Thoughtfully made coffee, familiar favorites, and a welcoming place to slow down for a while.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+            <a class="quiet-link" href="About.html">Get to know us</a>
+          </div>
+          <div class="hero-note">
+            <span class="note-stars" aria-hidden="true">✳</span>
+            <span>Made with care, served with a smile.</span>
+          </div>
         </div>
-      </div>
-      <div class="boxcard">
-        <div class="card">
-          <img src="images/ima02.jfif" alt="">
-          <p>Latte</p>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <div class="carousel" aria-label="A look inside the cafe">
+              <img class="images-car active" src="images/ima2.jpg" alt="Freshly made cappuccino on a ceramic saucer" />
+              <img class="images-car" src="images/ima3.jpg" alt="A coffee favorite prepared at Light Shot Cafe" />
+              <img class="images-car" src="images/ima4.jfif" alt="A warm cafe drink ready to enjoy" />
+              <img class="images-car" src="images/logolol.jpg" alt="A detail from Light Shot Cafe" />
+            </div>
+            <div class="carousel-controls" aria-label="Featured cafe photos">
+              <button class="carousel-button prev" type="button" onclick="slideimg(-1)" aria-label="Show previous photo">&#8592;</button>
+              <span class="carousel-label">A MOMENT AT LIGHT SHOT</span>
+              <button class="carousel-button next" type="button" onclick="slideimg(1)" aria-label="Show next photo">&#8594;</button>
+            </div>
+          </div>
+          <div class="image-caption"><span>GOOD COFFEE, GOOD COMPANY</span><span>01 — 04</span></div>
+          <span class="hero-decoration" aria-hidden="true">LS</span>
         </div>
-      </div>
-      <div class="boxcard">
-        <div class="card">
-          <img src="images/ima03.jfif" alt="">
-          <p>Expresso</p>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><span></span> SOMETHING FOR YOUR MOMENT</p>
+            <h2 id="menu-title">A few familiar <em>favorites.</em></h2>
+          </div>
+          <p>From the first sip to the last, find something that feels just right.</p>
         </div>
-      </div>
-      <div class="boxcard">
-        <div class="card">
-          <img src="images/ima04.jpg" alt="">
-          <p>Hot Chocolate</p>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-image"><img src="images/ima01.jfif" alt="Cappuccino topped with softly textured milk foam" loading="lazy" /></div>
+            <div class="menu-card-info"><span>01</span><h3>Cappuccino</h3><span class="menu-arrow" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image"><img src="images/ima02.jfif" alt="A smooth, creamy latte" loading="lazy" /></div>
+            <div class="menu-card-info"><span>02</span><h3>Latte</h3><span class="menu-arrow" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image"><img src="images/ima03.jfif" alt="A rich espresso served fresh" loading="lazy" /></div>
+            <div class="menu-card-info"><span>03</span><h3>Espresso</h3><span class="menu-arrow" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-image"><img src="images/ima04.jpg" alt="Hot chocolate topped with marshmallows" loading="lazy" /></div>
+            <div class="menu-card-info"><span>04</span><h3>Hot chocolate</h3><span class="menu-arrow" aria-hidden="true">↗</span></div>
+          </article>
         </div>
-      </div>
-    </div>
-    <div class="coffee-button">
-      <button><i>Buy us a coffee</i></button>
-    </div>
-    <footer>
-      Developed by Angan
+        <p class="menu-footnote">These are just a few of our favorites. <a href="Login.php">Sign in to see more <span aria-hidden="true">→</span></a></p>
+      </section>
+
+      <section class="closing-banner">
+        <div>
+          <p class="eyebrow"><span></span> YOUR TABLE IS WAITING</p>
+          <h2>Make room for a<br /><em>little good thing.</em></h2>
+        </div>
+        <a class="button button-light" href="Signup.php">Join the cafe <span aria-hidden="true">→</span></a>
+        <span class="banner-decoration" aria-hidden="true">☕</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="Home.html">Light Shot Cafe</a>
+      <p>Good coffee. A moment to yourself.</p>
+      <div class="footer-links"><a href="About.html">Our story</a><a href="Login.php">Sign in</a></div>
+      <small>© Light Shot Cafe</small>
     </footer>
     <script src="Javascripts/Homescript.js"></script>
   </body>

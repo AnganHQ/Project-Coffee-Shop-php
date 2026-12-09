@@ -217,3 +217,9 @@
             align-items: center;
             border-radius: 14px;
         }
+        .account-note {
+            margin: 12px 0;
+            color: #806b5a;
+            font-size: 13px;
+            text-align: center;
+        }
